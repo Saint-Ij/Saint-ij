@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ibrahim
 
-I'm a **Full-Stack Developer** specializing in the **MERN Stack** and **Python web development**.  
+I'm a **Full-Stack Developer** specializing in the **MERN Stack** and **Python development**.  
 I build **SSFR** systems — **Secure**, **Smart**, **Fast**, and **Reliable**.
 
 ---
