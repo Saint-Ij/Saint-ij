@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ibrahim
 
-I'm a **Full-Stack Developer** specializing in the **MERN Stack** and **Python development**.  
+I'm a **Full-Stack Developer** specializing in the **MERN Stack**.  
 I build **SSFR** systems — **Secure**, **Smart**, **Fast**, and **Reliable**.
 
 ---
@@ -8,7 +8,6 @@ I build **SSFR** systems — **Secure**, **Smart**, **Fast**, and **Reliable**.
 ### 🧠 About Me
 - 💡 Passionate about crafting **scalable and maintainable web systems**  
 - 🔐 Strong focus on **security**, **performance**, and **developer experience**  
-- 🤖 Currently exploring **AI Engineering/React Native** to build **smart, adaptive applications**  
 - 💬 Ask me about **JavaScript**, **Node.js**, **Python**, or **TypeScript**
 
 ---
@@ -34,9 +33,8 @@ I build **SSFR** systems — **Secure**, **Smart**, **Fast**, and **Reliable**.
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_API-02569B?logo=api&logoColor=white)
 
-#### 🧩 Frontend & Mobile
+#### 🧩 Frontend 
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
 ![MUI](https://img.shields.io/badge/MUI-007FFF?logo=mui&logoColor=white)
