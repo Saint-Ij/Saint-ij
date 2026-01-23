@@ -1,6 +1,7 @@
 # 👋 Hi, I'm Ibrahim
 
 I'm a **Full-Stack Developer**
+
 I build **SSFR** systems — **Secure**, **Smart**, **Fast**, and **Reliable**.
 
 ---
