@@ -2,25 +2,13 @@
 
 I'm a **Full-Stack Developer**
 
-I build **SSFR** systems — **Secure**, **Smart**, **Fast**, and **Reliable**.
+I build web and mobile applications end to end from idea to production ready.
 
 ---
 
 ### 🧠 About Me
-- 💡 Passionate about crafting **scalable and maintainable web systems**  
-- 🔐 Strong focus on **security**, **performance**, and **developer experience**  
+- 💡 Passionate about crafting **scalable and maintainable web and mobile systems**  
 - 💬 Ask me about **JavaScript**, **Node.js**, **Python**, or **TypeScript**
-
----
-
-### ⚙️ SSFR Principles I Build By
-
-| Principle | What It Means in My Code |
-|------------|--------------------------|
-| 🔒 **Secure** | Every API, query, and endpoint follows best security practices. |
-| 🧠 **Smart** | I integrate **AI and intelligent logic** for adaptive user experiences. |
-| ⚡ **Fast** | Asynchronous, optimized, and fine-tuned for speed. |
-| 🧱 **Reliable** | Tested, monitored, and production-ready — always. |
 
 ---
 
