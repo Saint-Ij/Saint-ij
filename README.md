@@ -51,9 +51,3 @@ I build web and mobile applications end to end from idea to production ready.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saint-ij/)
 
----
-
-<p align="center">
-  🚀 <b>I don’t just build apps — I build SSFR systems.</b><br/>
-  Secure • Smart (AI-driven) • Fast • Reliable
-</p>
