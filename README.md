@@ -2,13 +2,13 @@
 
 I'm a **Full-Stack Developer**
 
-I build web and mobile applications end to end from idea to production ready.
+I build cloud based web applications end to end from idea to production ready.
 
 ---
 
 ### 🧠 About Me
-- 💡 Passionate about crafting **scalable and maintainable web and mobile systems**  
-- 💬 Ask me about **JavaScript**, **Node.js**, **Python**, or **TypeScript**
+- 💡 Passionate about crafting **scalable and maintainable cloud based systems**  
+- 💬 Ask me about **JavaScript**, **Node.js**, **Python**, **cloud** or **AI Engineering**
 
 ---
 
@@ -44,8 +44,9 @@ I build web and mobile applications end to end from idea to production ready.
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?logo=visual-studio-code&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
----
+![AWS](https://shields.io)
+![Huawei Cloud](https://shields.io)
+![GCP](https://shields.io)---
 
 ### 🌍 Connect with Me
 
