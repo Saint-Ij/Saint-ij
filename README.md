@@ -44,9 +44,9 @@ I build cloud based web applications end to end from idea to production ready.
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?logo=visual-studio-code&logoColor=white)
-![AWS](https://shields.io)
-![Huawei Cloud](https://shields.io)
-![GCP](https://shields.io)---
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white)
+![Huawei Cloud](https://img.shields.io/badge/Huawei%20Cloud-FF0000?logo=huawei&logoColor=white)
+![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?logo=googlecloud&logoColor=white)
 
 ### 🌍 Connect with Me
 
